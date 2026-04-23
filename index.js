@@ -3,7 +3,7 @@ const app = express();
 const PORT = 3000;
 
 app.get('/', (req, res) => {
-  res.send('Hello from Node.js CI/CD Pipeline on AWS EC2! 🚀');
+  res.send('Hello from Node.js Web hook Test ! 🚀');
 });
 
 app.listen(PORT, () => {
