@@ -40,15 +40,9 @@ pipeline {
     post {
         success {
             echo 'Deployment Successful! 🚀'
-            mail to: 'your-email@gmail.com',
-                 subject: '✅ Build SUCCESS - Node App',
-                 body: 'Your Node.js app was successfully deployed on AWS EC2!'
         }
         failure {
             echo 'Deployment Failed! ❌'
-            mail to: 'your-email@gmail.com',
-                 subject: '❌ Build FAILED - Node App',
-                 body: 'Something went wrong with your Jenkins pipeline!'
         }
     }
 }
